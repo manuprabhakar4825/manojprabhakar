@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="action_billwise_dashboard" model="ir.actions.client">
+        <field name="name">BillWise Sales Summary</field>
+        <field name="tag">billwise_sales_dashboard.dashboard</field>
+    </record>
+
+    <menuitem id="menu_billwise_root" name="BillWise Sales" sequence="25"/>
+
+    <menuitem id="menu_billwise_dashboard"
+              name="Dashboard"
+              parent="menu_billwise_root"
+              action="action_billwise_dashboard"
+              sequence="1"/>
+
+    <menuitem id="menu_billwise_config"
+              name="Configuration"
+              parent="menu_billwise_root"
+              sequence="10"
+              groups="point_of_sale.group_pos_manager"/>
+
+    <menuitem id="menu_billwise_brands"
+              name="Brands"
+              parent="menu_billwise_config"
+              action="action_product_brand"
+              sequence="1"/>
+</odoo>

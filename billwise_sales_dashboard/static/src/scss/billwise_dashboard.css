@@ -1,0 +1,443 @@
+.o_billwise_dashboard {
+    --obw-navy: #16233f;
+    --obw-navy-light: #1f3a5f;
+    --obw-teal: #2f9e8f;
+    --obw-gold: #e0a52c;
+    --obw-red: #c0392b;
+    --obw-purple: #6c4a8e;
+    --obw-border: #e3e6ec;
+    --obw-bg: #f4f6f9;
+
+    position: relative;
+    background: var(--obw-bg);
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    font-size: 13px;
+    color: #2b2f38;
+}
+
+.o_billwise_dashboard * {
+    box-sizing: border-box;
+}
+
+/* Header */
+.obw_header {
+    background: var(--obw-navy);
+    border-top: 4px solid var(--obw-teal);
+    border-radius: 6px;
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    color: #fff;
+}
+
+.obw_header_title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.obw_logo {
+    font-size: 24px;
+}
+
+.obw_header_title h1 {
+    font-size: 20px;
+    margin: 0;
+    color: #fff;
+}
+
+.obw_subtitle {
+    font-size: 12px;
+    color: #b7c2d6;
+}
+
+.obw_header_actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.obw_badge {
+    border: 1px solid #3a4c6c;
+    border-radius: 4px;
+    padding: 6px 10px;
+    font-size: 12px;
+    color: #d7dee9;
+}
+
+.obw_btn_outline {
+    background: transparent;
+    border: 1px solid #4a5c7c;
+    color: #fff;
+    border-radius: 4px;
+    padding: 6px 12px;
+}
+
+.obw_btn_outline:hover {
+    background: #22335a;
+}
+
+.obw_btn_gold {
+    background: var(--obw-gold);
+    border: none;
+    color: #24140a;
+    font-weight: 600;
+    border-radius: 4px;
+    padding: 6px 12px;
+}
+
+.obw_btn_gold:hover {
+    filter: brightness(1.05);
+}
+
+/* Filters */
+.obw_filters {
+    background: #fff;
+    border: 1px solid var(--obw-border);
+    border-top: 3px solid var(--obw-teal);
+    border-radius: 6px;
+    padding: 14px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.obw_filters_row {
+    display: flex;
+    align-items: flex-end;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.obw_field {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 120px;
+}
+
+.obw_field label {
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #6b7280;
+    letter-spacing: 0.04em;
+}
+
+.obw_field input[type="date"],
+.obw_field select {
+    border: 1px solid var(--obw-border);
+    border-radius: 4px;
+    padding: 5px 8px;
+    font-size: 12px;
+    min-height: 30px;
+    background: #fff;
+}
+
+.obw_quickrange {
+    display: flex;
+    gap: 4px;
+    flex-wrap: wrap;
+}
+
+.obw_quickrange button {
+    border: 1px solid var(--obw-border);
+    background: #fff;
+    border-radius: 4px;
+    padding: 5px 10px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.obw_quickrange button.active {
+    background: var(--obw-navy);
+    color: #fff;
+    border-color: var(--obw-navy);
+}
+
+.obw_compare {
+    min-width: 160px;
+}
+
+.obw_checkbox {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    min-height: 30px;
+}
+
+.obw_reset {
+    margin-left: auto;
+    align-self: center;
+    background: transparent;
+    border: 1px solid var(--obw-border);
+    border-radius: 4px;
+    padding: 6px 12px;
+    color: #374151;
+    cursor: pointer;
+}
+
+.obw_filters_dims {
+    border-top: 1px solid var(--obw-border);
+    padding-top: 12px;
+}
+
+.obw_range_line {
+    background: #f4f6f9;
+    border-radius: 4px;
+    padding: 6px 10px;
+    font-size: 11px;
+    color: #4b5563;
+    width: fit-content;
+}
+
+/* KPI tiles */
+.obw_kpis {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(160px, 1fr));
+    gap: 14px;
+}
+
+.obw_kpi {
+    background: #fff;
+    border: 1px solid var(--obw-border);
+    border-radius: 6px;
+    padding: 14px 16px;
+    border-top: 4px solid var(--obw-navy-light);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.obw_kpi_blue { border-top-color: var(--obw-navy-light); }
+.obw_kpi_teal { border-top-color: var(--obw-teal); }
+.obw_kpi_gold { border-top-color: var(--obw-gold); }
+.obw_kpi_red { border-top-color: var(--obw-red); }
+.obw_kpi_purple { border-top-color: var(--obw-purple); }
+
+.obw_kpi_label {
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #6b7280;
+    letter-spacing: 0.04em;
+}
+
+.obw_kpi_value {
+    font-size: 22px;
+    font-weight: 700;
+    color: #16233f;
+}
+
+.obw_kpi_sub {
+    font-size: 11px;
+    color: #8892a0;
+}
+
+.obw_kpi_delta {
+    font-size: 11px;
+    color: var(--obw-teal);
+    font-weight: 600;
+}
+
+/* Charts / panels */
+.obw_charts_row {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 14px;
+}
+
+.obw_panel {
+    background: #fff;
+    border: 1px solid var(--obw-border);
+    border-radius: 6px;
+    padding: 14px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 0;
+}
+
+.obw_panel_title {
+    font-size: 13px;
+    font-weight: 700;
+    color: #16233f;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.obw_panel_hint {
+    margin-left: auto;
+    font-size: 11px;
+    font-weight: 400;
+    color: #9aa4b2;
+}
+
+.obw_dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.obw_dot_teal { background: var(--obw-teal); }
+.obw_dot_gold { background: var(--obw-gold); }
+.obw_dot_red { background: var(--obw-red); }
+
+.obw_chart_box {
+    position: relative;
+    height: 280px;
+}
+
+/* Records table */
+.obw_table_panel {
+    gap: 8px;
+}
+
+.obw_table_header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.obw_search {
+    border: 1px solid var(--obw-border);
+    border-radius: 4px;
+    padding: 6px 10px;
+    font-size: 12px;
+    min-width: 220px;
+}
+
+.obw_table_scroll {
+    overflow-x: auto;
+}
+
+.obw_table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+}
+
+.obw_table th {
+    text-align: left;
+    text-transform: uppercase;
+    font-size: 10px;
+    letter-spacing: 0.03em;
+    color: #6b7280;
+    border-bottom: 1px solid var(--obw-border);
+    padding: 8px 10px;
+    white-space: nowrap;
+}
+
+.obw_table td {
+    padding: 7px 10px;
+    border-bottom: 1px solid #f0f1f4;
+    white-space: nowrap;
+}
+
+.obw_table .obw_num {
+    text-align: right;
+}
+
+.obw_table_footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #6b7280;
+    padding-top: 4px;
+}
+
+.obw_pager {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.obw_pager button {
+    border: 1px solid var(--obw-border);
+    background: #fff;
+    border-radius: 4px;
+    padding: 4px 10px;
+    cursor: pointer;
+}
+
+.obw_pager button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+/* Footer legend */
+.obw_footer {
+    background: var(--obw-navy);
+    color: #b7c2d6;
+    border-radius: 6px;
+    padding: 10px 16px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    font-size: 11px;
+}
+
+.obw_footer b {
+    color: #fff;
+}
+
+.obw_loading {
+    position: absolute;
+    inset: 0;
+    background: rgba(244, 246, 249, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    color: var(--obw-navy);
+}
+
+@media (max-width: 1100px) {
+    .obw_kpis {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .obw_charts_row {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    .o_billwise_dashboard {
+        --obw-bg: #1a1d24;
+        --obw-border: #333844;
+        color: #e4e6eb;
+    }
+    .obw_filters,
+    .obw_kpi,
+    .obw_panel {
+        background: #23262e;
+    }
+    .obw_field input[type="date"],
+    .obw_field select,
+    .obw_search,
+    .obw_quickrange button,
+    .obw_pager button {
+        background: #2c3038;
+        color: #e4e6eb;
+        border-color: #3a3f4a;
+    }
+    .obw_kpi_value {
+        color: #f0f2f5;
+    }
+    .obw_table td {
+        border-bottom-color: #2c3038;
+    }
+}
